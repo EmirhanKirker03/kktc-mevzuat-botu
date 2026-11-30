@@ -4,6 +4,15 @@
  "not": "Meclis'e sunulan Yasa Gücünde Kararname metinleri (çoğunda gerekçe ile birlikte). docx metni Word içinden, taranmış PDF'ler yazı tanıma (tesseract, Türkçe) ile okunmuştur. Metinler değiştirilmemiştir. 11.11.2026: Meclis sitesinde henüz Word dosyası olmayan ya da yalnızca taranmış PDF olan 124, 126 ve 127/2026 sayılı kararnameler Resmî Gazete Ek I Bölüm II metin katmanından alındı (kayıtta \"kaynak\" alanı). 23.11.2026: 126 ve 127/2026 Meclis Word dosyası çıkınca onunla değiştirildi; 124/2026 Meclis'te hâlâ yalnızca PDF olduğu için Gazete kopyası kaldı.",
  "kayitlar": [
   {
+   "tarih": "24/11/2026",
+   "ad": "Bilançoların Güncellenmesine İlişkin Mali Düzenleme İle Alakalı Yasa Gücünde Kararname",
+   "dosya": "8562223_YGK son sekli.pdf",
+   "url": "https://cm.gov.ct.tr/Yasalar/8562223_YGK%20son%20sekli.pdf",
+   "metin_dosyasi": "veri/meclis-ygk/metin/8562223_YGK_son_sekli.txt",
+   "cikarim": "pdf-metin",
+   "karakter": 13395
+  },
+  {
    "tarih": "17/11/2026",
    "ad": "Bilançoların Güncellenmesine İlişkin Mali Düzenleme Hakkında Yasa Gücünde Kararnamenin Değiştirilmesi Hakkında Yasa Gücünde Kararname",
    "dosya": "6994129_Bilanc_olarin gu_ncellenmesi kararname bas_vuru uzatma hakkinda deg_is_iklik Kararnamesi kasim 2026.docx",

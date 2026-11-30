@@ -1,0 +1,728 @@
+: BAŞKAN YARDIMCISI 
+imza 
+Unvanı 
+İmza 
+--'-~f~ 
+Sayfa 11 
+FIUvL099 / 13.09.2017 / Rev.14 / Rev. Tarihi: 12.03.2026 
+Karar Tarihi : 6.11.2026 
+Karar No : 2026 -K/BTHK -50.154 
+Karar Konusu : Numara Taşınabilirliği Uygulama Usullerine İlişkin Tebliğ'in Yasalaşması 
+[SAYFA 39]
+5532
+Numara Taşınabilirliği Uygulama Usullerine İlişkin Tebliğ 
+Elektronik Haberleşme Yasası 
+6/2012, 21/2014, 39/2016, 27/2019, 31/2019, 11/2022 ve 23/2025 Sayılı Yasalar 
+Bilgi Teknolojileri ve Haberleşme Kurumu Yönetim Kurulu, 6/2012 sayılı Elektronik 
+Haberleşme Yasası uyarınca hazırlanan ve 20.05.2016 tarihli ve R.G 64 ile Resmi Gazete'de 
+yayımlanarak yürürlüğe giren Numara Taşınabilirliği Tüzüğü'nün 30'uncu Maddesinin 
+kendisine verdiği yetkiyi kullanarak aşağıdaki Tebliği yapar: 
+Kısa İsim 
+Madde-! 
+Bu Tebliğ "Numara Taşınabilirliği Uygulama Usullerine İlişkin Tebliğ" olarak 
+isimlendirilir. 
+Amaç ve Kapsam 
+Madde-2 
+Bu Tebliğ, Elektronik Haberleşme Yasası'nın 46'ncı Maddesi uyarınca hazırlanan ve 
+20.05.2016 tarihli ve R.G 64 ile Resmi Gazete'de yayımlanarak yürürlüğe giren Numara 
+Taşınabilirliği Tüzüğü kapsamındaki numara taşınabilirliği hizmet sürecine, talep ve/veya 
+başvuru ve/veya iptal süreçlerine ve sistem güncelleme ve/veya arızanın giderlimesine yönelik 
+sürelerin uygulanmasına ilişkin usullerinin belirlenmesi amacıyla Kurul kararı ile 
+yayım lanmıştır. 
+Tefsir 
+Madde-3 
+(1) "AKM", Mobil haberleşme sağlayıcıları adına işlem yapmaya yetkili Abone Kayıt 
+Merkezleri'ni anlatır. 
+"Alıcı Haberleşme Sağlayıcı", Verici haberleşme sağlayıcıdan kendisine numara 
+taşınan veya taşınma sürecinde olunan haberleşme sağlayıcıyı anlatır. 
+"Alıcı", Alıcı Haberleşme Sağlayıcıyı anlatır. 
+[SAYFA 40]
+5533
+"Anahtar Performans Göstergesi", Key Performance Indicator (KPI) Bir organizasyon 
+veya belirli bir faaliyetin başarısını değerlendirmede kullanılan performans ölçütlerini 
+anlatır. 
+"Kayıt Numarası", ticaret sicil numarasını ve/veya yürürlükteki mevzuat uyarınca 
+KKTC Şirketler Mukayyitliği nezdinde kayıt ve tescil edilmiş olan tüzel kişilere 
+ve/veya şahıs işletmelerine verilen kayıt numarasını anlatır. 
+"Kimlik Bilgileri", Kimlik Türü, Kimlik Numarası, Ad, Soyadı, Doğum Tarihi ve 
+Önceki Soyad bilgileri gibi numara taşıma sürecinde kullanılan abonenin kimliğini ispat 
+etmeye yarayan bilgileri anlatır. 
+"NTS", "(Numara Taşınabilirliği Sistemi)", Taşınmış numaralar, bu numaralara ilişkin 
+yönlendinne ve haberleşme sağlayıcı bilgileri ile diğer ilgili bilgilerin tutulduğu ve 
+numaranın taşınması sırasında haberleşme sağlayıcılar arasında bilgi alışverişinde de 
+kullanılabilen ortak referans veri tabanını anlatır. 
+"Sistem", Numara Taşınabilirliği Sistemi'ni (NTS) anlatır. 
+'Toplu Başvuru", 1 O adet mobil numaradan daha fazla sayıda mobil numaranın 
+taşınması için yapılan başvuruyu anlatır. 
+"Tüzük"; Numara Taşınabilirliği Tüzüğü'nü anlatır. 
+"Verici Haberleşme Sağlayıcı", Kendisinden alıcı haberleşme sağlayıcıya numara 
+taşınan veya taşınma sürecinde olunan haberleşme sağlayıcıyı anlatır. 
+"Verici", Verici Haberleşme Sağlayıcıyı anlatır. 
+"Yasa", 6/2012 sayılı Elektronik Haberleşme Yasası'nı anlatır. 
+"Yetki Belgesi", Numara taşıma işlemi için bir kişinin yetkili olduğunu gösteren birden 
+fazla yöneticisi olan şirket veya kuruluşlarda yönetim kurulu karar yazısı veya numara 
+taşıma talebini gerçekleştirecek kişiye imza sirkülerinde belirtilmiş kişi ve/veya 
+kişilerce imzalanmış kurumsal işlem yetki belgesi veya kurum ve kuruluşlarda yetkili 
+kişiyi gösteren atanma yazısını anlatır. 
+(2) Bu dokümanda geçen ve yukarıda yer almayan tanım ve kısaltmalar için Yasa ve 
+Tüzükte yer alan tanım ve kısaltmalar geçerlidir. 
+[SAYFA 41]
+5534
+Bireysel Abonelerden Alınacak Belgeler, Belgelerin İşlenmesi ve Saklanması 
+Madde-4 
+(1) Alıcı, numara taşıma için gerekli tüm kimlik bilgi ve belgeleri numara taşıma talebinde 
+bulunan aboneden veya vekilinden alır ve bilgileri elektronik form üzerine yazar veya 
+yazdırır. 
+(2) Alıcı tarafından aboneden alınması gereken, abonenin kimliğini ispat etmeye yarayacak 
+tüm belgelerin doğruluğuna ilişkin sorumluluk yine alıcıya aittir. 
+(3) Bireysel aboneliklerde, alıcı tarafından asgari olarak aşağıdaki belgeler talep edilir: 
+(A) Aboneye ait kimlik belgesi. 
+(B) Vekil tarafından başvuru yapılmış ise; 
+(a) Tasdik Memurundan onaylı ve numara taşıma işlemine özgü verilmiş 
+vekaletname, 
+(b) Vekile ait kimlik belgesi, 
+(c) Numarasını taşıyacak aboneye ait kimlik belgesi. 
+( 4) Alıcı, bu maçidenin 3 'üncü fıkrasında belirtilen belgeleri ve abone veya vekili tarafından 
+imzalanmış elektronik başvuru formunu imza şekline bağlı olarak doğrudan sisteme 
+yükler ve/veya elektronik tarayıcı kullanarak tarar. 
+(5) Alıcı, yukarıda taranan belgeleri elektronik form birinci sayfa olacak şekilde elektronik 
+imza ile imzalar ve taşıma talebinin iletim süresi içerisinde vericiye iletilmek üzere 
+NTS'e gönderir. 
+(6) Numara taşınabilirliği sürecinde alıcı tarafından abonelerden temin edilen evrakların 
+aslının muhafaza edilmesi ve arşivlenmesi sorumluluğu, abonenin numara taşıma talep 
+tarihinden itibaren 2 (İki) yıl süre ile alıcıya aittir. 
+(7) Alıcının numara taşımaya ilişkin süreci başlatabilmesi için, numara taşıma talebinde 
+bulunan abone veya abone adına işlem yapmaya yetkili kişinin Numara Taşıma Talep 
+Formunda imzasının bulunması zorunludur. İmza bulunmamasına rağmen sisteme 
+yüklenen başvurular geçersizdir. 
+[SAYFA 42]
+5535
+Bireysel Abonelerden Alınacak Kimlik Türleri ve Bunların Sisteme İşlenmesi 
+Madde-5 
+(1) Numara taşıma işlemlerinde alıcı tarafından talep edilecek ve abone tarafından temin 
+edilecek kimlik türleri: 
+(A) KKTC vatandaşları: KKTC Kimliği, KKTC Pasaportu, KKTC Sürüş Ehliyeti, 
+(B) TC vatandaşları: TC Nüfus Cüzdanı ve TC Pasaportu, 
+(C) Diğer ülke vatandaşları: Vatandaşlığının bulunduğu Pasaport, 
+(Ç) AB vatandaşları: Vatandaşlığının bulunduğu pasaport veya kimlik, 
+(D) Bu maddenin 3 'ncü fıkrasında belirtilen asker, polis ve benzeri hususi görev 
+kimlikleri. 
+(2) (A) Alıcı, elektronik formda abone tarafından sunulan kimlik türünün işaretlendiğini 
+ve öncelikli olarak kimlik numarası var ise kimlik numarasının, olmaması halinde 
+ise sunulan kimlik türüne ait numaranın form üzerine kayıt edildiğini gerçekleştirir 
+veya kontrol eder. 
+(B) Pasaport ile yapılan başvurularda pasaportta kimlik numarası var ise sisteme giriş 
+yapılırken kimlik numarası kullanılacak ve kimlik kumarasının bulunmaması 
+halinde sisteme giriş yapılırken pasaport numarası kullanılacaktır. 
+(C) KKTC Sürüş Ehliyeti ile yapılan başvurularda sisteme giriş yapılırken ehliyet 
+Uzerinde yer alan kimlik numarası kullanılacaktır. 
+(3) Polis veya askerlik hizmetleri gibi hususi görev nedenleri ile kimlik kartı, nüfus cüzdanı 
+veya passport belgesinin bulunmadığı hallerde belirtilen görev kapsamında ilgili kişilere 
+tahsis edilen resmi belge kimlik belgesi olarak kabul edilir ve bu belge üzerinde kimlik 
+kartı numarasının var olması halinde sisteme giriş yapılırken kimlik numarası, olmaması 
+halinde ise konu resmi belge üzerindeki numara kullanılacaktır. 
+[SAYFA 43]
+5536
+(4) Yukarıda yer verilen kimlik türleri dışında bir kimlik türü ile başvuruda bulunulması 
+veya farklı süreç gerektiren bir başvuruya konu olunması halinde alınacak belge ve 
+yöntem Kurul tarafından ayrıca belirlenir. 
+Bireysel Abone Kimlik Bilgilerinin Verici Tarafından Kontrol Edilmesi 
+Madde-6 
+(l) Verici, taşıma talebi kontrol süresi içerisinde işbu Tebliğin 5'inci Maddesi uyarınca 
+alıcı tarafından kendisine iletilen kimlik numarasının kendi kayıtlarındaki numara ile 
+eşleşmesi durumunda talebi doğrudan ve diğer bilgilere bakmaksızın kabul eder. 
+(2) (A) Alıcı tarafından kendisine iletilen kimlik numarasının kendi kayıtlarındaki numara 
+ile eşleşmemesi halinde verici, elektronik fonnda yer alan "Adı", "Soyadı" ve "Doğum 
+Tarihi" alanlarını işbu Tebliğin 11 'inci Maddesinde yer alan tereddüt yaratmayan kayıt 
+farklılıkları çerçevesinde kontrol eder ve eşleşme sağlanır ise talebi onaylar. 
+(B) "Soyadı" alanının vericide yer alan kayıtlarla eşleşmemesi durumunda elektronik 
+fonnda yer alan "Önceki soyadı" alanı kontrol edilir. "Önceki soyadı" alanı, 
+tereddüt yaratmayan kayıt farklılıkları çerçevesinde değerlendirilir ve yapılan 
+kontrol ve değerlendinneler sonucunda eşleşmesi sağlanır ise talep onaylanır. 
+(3) Numara taşıma talebinde bulunan bireysel aboneye ilişkin kimlik bilgilerinin tereddüt 
+yaratmayan kayıt farklılıkları çerçevesinde kendisinde yer alan bilgilerle eşleşmemesi 
+durumunda verici, Tüzüğün 8'inci maddesindeki ret gerekçelerinden hangisi olduğunu 
+belirterek taşıma talebini kontrol süresi içerisinde reddeder. 
+(4) KKTC kimlik kartlarının yenilenme süreci dikkatte alındığında; KKTC kimlik kartı 
+numarasının kaç hane olduğuna bakılmaksızın her zaman son 6 hanesi dikkate alınarak 
+değerlendirme ve eşleşme yapılır. 
+(5) Verici, kendi şebekesinden taşınacak bir numara talebine ilişkin olumlu cevabını 
+NTS 'ye gönderirken, bu cevap abonenin her bir numarasının faturalı veya faturasız 
+şeklinde hat türünü de içerecektir. 
+[SAYFA 44]
+5537
+NTS'ye İletilecek Bireysel Abone Belgeleri 
+Madde-7 
+(]) "Bireysel Aboneler İçin Mobil Numara Taşıma Talep Formu" 
+(2) Kimlik Belgesinin Taranmış Kopyası 
+(3) Tasdik Memurundan Onaylı ve Numara Taşıma İşlemine Özgü Verilmiş 
+Vekaletnamenin Taranmış Kopyası (vekil ile başvuru halinde) 
+(4) Vekile Ait Kimlik Belgesinin Taranmış Kopyası (vekil ile başvuru halinde) 
+Kurumsal Abonelerden Alınacak Belgeler, Belgelerin İşlenmesi ve Saklanması 
+Madde-8 
+(]) Alıcı, numara taşıma için gerekli tüm kimlik bilgi ve belgelerini, numara taşıma 
+talebinde bulunan kurumsal aboneyi temsil eden yetkili kişiden alır ve bilgileri 
+elektronik form üzerine yazar veya yazdırır. 
+(2) Alıcı tarafından aboneden alınması gereken, abonenin kimliğini ispat etmeye yarayacak 
+tüm belgelerin doğruluğuna ilişkin sorumluluk yine alıcıya aittir. 
+(3) Kurumsal aboneliklerde, alıcı tarafından asgari olarak aşağıdaki belgeler talep edilir: 
+(A) Yürürlükteki mevzuat uyarınca, Şirketler Mukayyitliği nezdinde kayıt ve tescil 
+edilmiş şirketler, ortaklıklar veya diğer tüzel kişiler ile tescil edilmiş olan veya 
+olmayan şahıs işletmeleri için: 
+(a)Numara taşıma talebinde bulunacak kişinin imza örneğinin ve şirket kaşesinin 
+bulunduğu yetki belgesi, 
+(b )Onay Belgeleri, 
+(c)Başvuru yapan kişiye ait kimlik belgesi, 
+(d)Tasdik Memurundan onaylı İmza Sirküleri. 
+Ancak tescil edilmiş olan veya olmayan şahıs işletmeleri için sadece (c) bendindeki 
+belge talep edilir. 
+[SAYFA 45]
+5538
+(B) Şirket olmayan Diğer Kurum, Kuruluş veya Kamu Tüzel Kişiler için: 
+(a) Numara taşıma talebinde bulunacak kişinin imza örneğinin ve Şirket olmayan 
+Diğer Kurum, Kuruluş veya Kamu Tüzel Kişinin kaşesini bulunduğu yetki belgesi, 
+(b) Kamu tüzel kişinin ita amirini gösterir resmi belge veya yönetim kurulu veya 
+benzer yönetim organlarının oluşumu veya atanmasını gösterir belge, 
+(c) İta amiri, yönetim kurulu veya benzer yönetim organları tarafından numara 
+taşıma talebine ilişkin alınan karar yazısı, 
+(ç) Başvuru yapan kişiye ait kimlik belgesi. 
+(4) Alıcı, kayıt numarasına sahip olmayan Kurum, Kuruluş veya Kamu Tüzel Kişiler için 
+dolduracağı "Kurumsal Aboneler İçin Mobil Numara Taşıma Talep Formu'"nda 
+bulunan kayıt numarası alanını boş bırakacaktır. 
+(5) Alıcı, bu maddenin 3 'üncü fıkrasında belirtilen belgeleri ve şirket yetkilisi tarafından 
+imzalanmış elektronik başvuru formunu imza şekline bağlı olarak doğrudan sisteme 
+yükler ve/veya elektronik tarayıcı kullanarak tarar. 
+(6) Birden fazla yöneticisi veya direktörü olan kurum, kuruluş ve şirketlerde numaranın 
+taşınması için verilecek yetki belgesi direktörler onay belgesinde görülen ve imza 
+sirkülerinde imzası bulunan kişi ve/veya kişilerce imzalanmış veya yönetim kurulu 
+kararı şeklinde olmalıdır. 
+(7) Alıcı, yukarıda taranan belgeleri elektronik form birinci sayfa olacak şekilde elektronik 
+imza ile imzalar ve taşıma talebinin iletim süresi içerisinde vericiye iletilmek üzere 
+NTS'e gönderir. 
+(8) Numara taşınabilirliği sürecinde alıcı tarafından abonelerden temin edilen belge ve 
+evrakların aslının muhafaza edilmesi ve arşivlenmesi sorumluluğu, abonenin numara 
+taşıma talep tarihinden itibaren 2 (iki) yıl süre ile alıcıya aittir. 
+(9) Alıcının numara taşımaya ilişkin süreci başlatabilmesi için, numara taşıma talebinde 
+bulunan abone veya abone adına işlem yapmaya yetkili kişinin Numara Taşıma Talep 
+Formunda imzasının bulunması zorunludur. İmza bulunmamasına rağmen sisteme 
+yüklenen başvurular geçersizdir. 
+[SAYFA 46]
+5539
+Kurumsal Abone Kimlik Bilgilerinin Verici Tarafından Kontrol Edilmesi 
+Madde-9 
+(1) Yerici, taşıma talebi kontrol süresi içerisinde işbu Tebliğin 8'inci Maddesi uyarınca alıcı 
+tarafından kendisine iletilen Kayıt Numarasınının kendi kayıtlarındaki numara ile 
+eşleşmesi durumunda talebi doğrudan ve diğer bilgilere bakmaksızın kabul eder. 
+(2) Alıcı tarafından kendisine iletilen Kayıt Numarasının kendi kayıtlarındaki numara ile 
+eşleşmemesi veya bu numaranın var olmaması halinde verici, elektronik formda yer 
+alan "Ticaret Ünvanı/Kurum Adı" alanlarını işbu Tebliğin l l 'inci Maddesinde yer alan 
+tereddüt yaratmayan kayıt farklılıkları çerçevesinde kontrol eder ve eşleşme sağlanır ise 
+talebi onaylar. 
+(3) Numara taşıma talebinde bulunan kurumsal aboneye ilişkin bilgilerin tereddüt 
+yaratmayan kayıt farklılıkları çerçevesinde kendisinde yer alan bilgilerle eşleşmemesi 
+durumunda verici, Tüzüğün 8'inci maddesindeki ret gerekçelerinden hangisi olduğunu 
+belirterek taşıma talebini kontrol süresi içerisinde ret eder. 
+(4) Verici, kendi şebekesinden taşınacak bir numara talebine ilişkin olumlu cevabını 
+NTS'ye gönderirken, bu cevap abonenin her bir numarasının faturalı veya faturasız 
+şeklinde hat türünü de içerecektir. 
+(5) (A) Kurumsal aboneler, her bir numara taşıma talep fonnu ile en fazla 10 (On) adet 
+numara için taşıma talebinde bulunabilirler. 
+(B) Ancak kurumsal bir abonenin toplu başvuru talep etmesi halinde alıcı, talep fonnuna 
+ek yapmak sureti ile tüm numaraların sisteme girilebileceği bir arayüzü tasarlar 
+veya kullanır. 
+(C) Bu maddede belirtilen toplu başvurular için alt referans numaraların verilmesi 
+alıcının sorumluluğundadır. 
+[SAYFA 47]
+5540
+NTS'ye İletilecek Kurumsal Abone Belgeleri 
+Madde-10 
+(1) Yürürlükteki mevzuat uyarınca, Şirketler Mukayyitliği nezdinde kayıt ve tescil 
+edilmiş şirketler, ortaklıklar veya diğer tüzel kişiler ile tescil edilmiş olan veya 
+olmayan şahıs işletmeleri için: 
+(A) "Kurumsal Aboneler İçin Mobil Numara Taşıma Talep Fonnu" 
+(8) Numara Taşıma Talebinde Bulunacak Kişinin Kimlik Belgesinin Taranmış Kopyası, 
+(C) Yetki Belgesinin Taranmış Kopyası, 
+(Ç) Onay Belgelerinin Taranmış Kopyaları, 
+(D) Tasdik Memurundan onaylı İmza Sirkülerinin taranmış Kopyası. 
+Ancak tescil edilmiş olan veya olmayan şahıs işletmeleri için sadece (A) ve (B) 
+bendindeki belgenin taranmış kopyası. 
+(2) Şirket olmayan Diğer Kurum, Kuruluş veya Kamu Tüzel Kişiler için: 
+(A)"Kurumsal Aboneler İçin Mobil Numara Taşıma Talep Fonnu" 
+(B) Kamu tüzel kişinin ita amirini gösterir resmi belge veya Yönetim Kurulu veya benzer 
+yönetim organlarının oluşumu veya atanmasını gösterir belgenin taranmış kopyası, 
+(C) İta amiri, yönetim kurulu veya benzer yönetim organları tarafından numara taşıma 
+talebine ilişkin alınan Karar Yazısı veya Yetki Belgesinin taranmış kopyası, 
+(Ç) Yetki Belgesi ile Yetkilendirilmiş Kişiye Ait Kimlik Belgesinin Taranmış Kopyası. 
+Tereddüt Yaratmayan Kayıt Farklılıkları 
+Madde-11 
+(1) Bireysel Aboneler İçin Tereddüt Yaratmayan Kayıt Farklılıkları: 
+Aşağıda belirtilmiş olan kuralların uygulanmasında vericideki veriler ve bilgiler 
+referans olarak alınmalıdır. 
+(A) Vericide herhangi bir kimlik numarasının bulunmaması ve/veya kimlik 
+numaralarının eşleşmemesi durumunda kontrol edilecek olan "Adı" ,"Soyadı" , 
+[SAYFA 48]
+5541
+"Doğum Tarihi" ve mevcut olması halinde "Önceki Soyadı" bilgilerinin 
+bulunduğu alanlarda; 
+• 5 harfe kadar 1 harf hatası, 
+• 6-10 harf arası için 2 harfhatası, 
+• 1 I harf ve yukarısı için 3 harf hatası, 
+göz ardı edilerek doğru kabul edilir. 
+(B) "Adı" ve "Soyadı" alanında birden fazla isim olması halinde en az 1 (Bir) "Ad" 
+ve en az 1 (Bir) "Soyadı" eşleşiyor ise alan doğru kabul edilir. 
+Alıcınm gönderdiği: 
+Vericideki: 
+(C) "Adı", "Soyadı" ve mevcut olması halinde "Önceki Soyadı" alanlarmda 
+aşağıdaki çizelgede yer alan farklılıklar hata kabul edilmeyerek, göz ardı edilir ve 
+bu maddenin (A) bendinde yer alan harf hatası sınırları kapsamında 
+değerlendirilmez. 
+Başvurudaki Kayıttaki harf Ba,vurudaki Kayıttaki harf 
+harf harf 
+a a ş s 
+a a s ş 
+C ç u Ü 
+ç C Ü u 
+g ğ u Ü 
+ğ g ı1 u 
+i 1 w V 
+1 i V w 
+1 1 w vv 
+i i vv w 
+o ö q k 
+ö o K q 
+[SAYFA 49]
+5542
+(Ç) Kontrol edilmesi zorunlu her bir alan kendi içinde değerlendirilerek yukarıda 
+belirtilmiş olan kuralların dışında olan bir hatanın tespit edilmesi halinde başvuru 
+reddedilir. 
+(2) Kurumsal Aboneler İçin Tereddüt Yaratmayan Kayıt Farklılıkları: 
+Aşağıda belirtilmiş olan kuralların uygulanmasında vericideki veriler ve bilgiler 
+referans olarak alınmalıdır. 
+(A) Vericide herhangi bir kayıt numarasının bulunmaması veya eşleşmemesi 
+durumunda kontrol edilecek olan "Ticaret Ünvanı/Kurum Adı", 
+• 5 harfe kadar 1 harf hatası, 
+• 6-10 harf arası için 2 harf hatası, 
+• 11 harf ve yukarısı için 3 harf hatası, 
+göz ardı edilerek doğru kabul edilir. 
+(B) "Ticaret Unvanı/Kurum Adı" alanında yer alan genel kabul görmüş kısaltmalar(&, 
+ve, AND, LTD, ŞTİ ve bunlar gibi diğer kısaltmalar) doğru kabul edilir ve bu 
+hususlarda olabilecek farklılıklar başvurunun reddedilmesi için gerekçe olamaz. 
+(C) "Kayıt Numarası"'nda yer alan alfabetik kısaltmalar için kullanılan harflerin 
+başında, arasında veya sonunda (M.Ş., Y.Ş., M.Ş, Y:Ş, ve benzeri) nokta veya 
+noktalama işareti olup olmadığına bakılmaksızın abone bilgilerinin bulunduğu 
+evraktaki bilgiler ile uyuşması durumunda başvuru doğru kabul edilir. 
+(Ç) Kayıt numarasında bulunan alfabetik karakterler ile ardından gelen sayılar arasında 
+boşluk bırakılmamalı ve alfanümerik bir küme oluşturulmalıdır. Örneğin: MŞ1234 
+(D) Kayıt numarasında, yer alan rakamlar her iki rakam dahil 0-9 arasında 
+(l ,2,3,4,5,6,7,8,9,0) olmalıdır. 
+(E) Kayıt numarasında yer alan rakamlarda, sıfırdan farklı olan ilk rakamdan önceki 
+sıfırlar dikkate alınmadan eşleştirme yapılmalıdır. Örneğin; 000012, 00012, 0012 
+veya O 12 sadece 12 olarak değerlendirilmelidir. 
+[SAYFA 50]
+5543
+NTS'de Kullanılacak Formlar 
+Madde-12 
+(1) NTS 'de kullanılacak olan formlar, bireysel ve kurumsal abonelerin numara taşıma 
+taleplerinin, numara taşıma iptal taleplerinin ve sahtecilik (fraud) bildirimlerinin NTS 
+sistemine iletilmesinde kullanılacak olan elektronik formlar olup işbu formlar Tebliğ'e 
+eklidir: 
+(A)Bireysel Aboneler İçin Mobil Numara Taşıma Talep Formu (EK-1) 
+(B) Bireysel Aboneler İçin Mobil Numara Taşıma Sahtecilik Formu (Sahtecilik­
+Fraud) (EK-2) 
+(C) Kurumsal Aboneler İçin Mobil Numara Taşıma Talep Formu (EK-3) 
+(Ç) Kurumsal Aboneler Mobil Numara Taşıma Sahtecilik Formu (Sahtecilik­
+Fraud) (EK-4) 
+(D) Mobil Numara İade Formu (Haberleşme Sağlayıcıları tarafından Numara iade 
+edilmesinde kullanılacaktır.) (EK-5) 
+(E) Hatalı işlem için başvuru formu kullanılmayacaktır. Web servisi üzerinden işlem 
+gerçekleştirilecektir. 
+(2) Mobil numaralara sahip haberleşme sağlayıcıları bu maddeye konu formların 
+benzerlerini kendi sistemlerinde ve elektronik ortamda aynen tasarlamakla 
+yükümlüdürler. 
+Formların Doldurulmasına İlişkin Alıcı Tarafından Uyulacak Kurallar ve Vericinin 
+Reddetme Hakkı 
+Madde-13 
+Fonnların doğru bir şekilde doldurulması alıcının sorumluluğunda olup, alıcılar aşağıda 
+beliıtilen konulara azami hassasiyeti gösterir ve uyarlar ancak aşağıda verici tarafından red 
+gerekçesi sayılacağı belirtilen durumlar reddedilebilecek olup belirtilmeyenler red gerekçesi 
+sayılmayacaktır. 
+[SAYFA 51]
+5544
+(l) Elektronik formlar doldurulurken büyük harfler kullanılmalı ve hiçbir şekilde küçük 
+harf kullanılmamalıdır. 
+(2) Elektronik formlardaki abone bilgileri mümkün olduğunca harf ve/veya sayı hatası 
+yapılmadan girilmelidir. 
+(3) Abonenin birden fazla "Ad" ve/veya "Soyad"'a sahip olması halinde alıcı, "Bireysel 
+Aboneler İçin Mobil Numara Taşıma Talep Formu"na tüm ad ve soyadları açık bir 
+şekilde ve her biri arasında I (Bir) boşluk bırakılacak şekilde yazar veya yazdırır. 
+Örnek: 
+(4) Alıcı, tereddüt yaratmayan kayıt farklılıklarının doğum tarihi bilgisine uygulanmaması 
+nedeni ile "Bireysel Aboneler İçin Mobil Numara Taşıma Talep Formu"na işlenecek 
+doğum tarihi bilgisini DD/MMNYYY formatında ve doğru şekilde yazmak veya 
+yazdırmakla yükümlüdür. 
+(5) (A) Abonelerin başvurusu sırasında, elektronik formlardaki abone tarafından 
+doldurulması belirtilen kısımlar haricindeki diğer tüm kısımlar haberleşme sağlayıcılar 
+veya AKM çalışanları tarafından öncelikle elektronik ortamda doldurulacak ve 
+yazıcıdan A4 kağıdı üzerine siyah beyaz olarak yeterli koyulukta formun çıktısı 
+aiıııacaktır. 
+(B) Yukarıda belirtilen çıktının alınmasını müteakip abone tarafından doldurulması 
+belirtilen kısımlar abonenin el yazısı ile tamamlanacaktır. 
+(6) Elektronik ortamda ve abonenin el yazısı ile tamamlanan form alıcı tarafından 
+elektronik imza ile imzalanarak sisteme iletilecektir. 
+(7) Bireysel veya kurumsal abonelerden işbu Tebliğ'in 4'üncü ve 7'nci Maddeleri uyarınca 
+alınacak tüm evraklar ve belgeler elektronik tarayıcı kullanılarak taranır ve taranan 
+evraklar tek doküman şeklinde ancak elektronik form birinci sayfa olacak şekilde 
+sisteme yüklenir. 
+[SAYFA 52]
+5545
+(8) Abonenin imzasının bulunduğu bölümdeki tarih el yazısı ile doldunnuş olmalı bu tarih 
+fonnun sağ üst köşesindeki tarih ile bire bir aynı olmalıdır. 
+(9) Elektronik fonnlarda işaretlenen kimlik türü ile aboneden veya vekilinden alınıp 
+sisteme gönderilmek için taranan kimlik belgesi aynı olmalı; olmaması halinde işbu 
+durum verici tarafından red gerekçesi sayılacaktır. 
+(1 O) (A) Bireysel aboneliklerde, vekil tarafından yapılacak işlemlerde kullanılacak 
+formlardaki "Abone Bilgiler" kısmına ilaveten "Başvuruyu Yapan Vekil İse" 
+kısmı da doldurulmalı ve onay alanındaki "İmza" ve "Adı, Soyadı" kısmına 
+vekilin bilgileri girilmeli ve vekilin imzası alınmalıdır. 
+(B) Ancak, "Başvuruyu Yapan Vekil İse" kısmı ile onay alanındaki "Adı, Soyadı" 
+kısımlarının belirtildiği şekilde ve doğru olarak doldurulması gerekliliği alıcının 
+yükümlülüğü olduğundan verici tarafında bu alanların doğruluğuna ilişkin 
+herhangi bir kontrol yapılmayacak ve ret gerekçesi sayılmazken, "İmza" 
+alanının boş olması ret gerekçesi olacaktır. 
+( 11) (A) Abonenin kendisi tarafından yapılacak işlemlerde kullanılacak formların onay 
+alanındaki "İmza" ve "Adı, Soyadı" kısımlarının abonenin el yazısı ile birtamam 
+doldunnuş olması gerekliliği alıcının yükümlülüğüdür. 
+(B) Ancak "Adı, Soyadı" alanının doldurulmadığı haller verici tarafında ret gerekçesi 
+sayılmazken, "İmza" alanının boş olması ret gerekçesi olacaktır. 
+(12) Taşınmak istenen abone numaraları 10 hane olarak yazılır. 
+(13) Fonn üzerinde taşınacak numara bilgileri kısmında bulunan verici ve alıcı haberleşme 
+sağlayıcı alanları doldurulurken; 
+(A) Verici Haberleşme Sağlayıcı ve Alıcı Haberleşme Sağlayıcı alanlarına 
+öncelikle yönlendirme kodları yazılır; yönlendirme kodundan sonra yine 
+aynı satıra"-" konularak ilgili haberleşme sağlayıcının şirket ismi yazılır. 
+[SAYFA 53]
+5546
+(8) Şirket isimleri yazılırken Kıbrıs Mobile Operations Ltd. KKTCELL olarak 
+ve Vodafone Mobile Operations Ltd. VODAFONE olarak yazılacaktır. 
+(14) (A) AKM tarafından, başvuru yapan aboneye başvuru türüne bakılmaksızın 
+başvurusunun alındığına dair "Alındı Belgesi" verilmesi zorunludur. 
+(B) Bu belge aboneye ait başvurunun birebir kopyası olup; bu kopya üzerinde; 
+(a)AKM şirket ismi, 
+(b )AKM tarafından yetkili imza, 
+(c)AKM'ye ait kaşe, 
+(ç) Teslim tarihi, 
+(d)AKM'nin başvunıyu teslim aldığına dair açık bir ibaresinin bulunması 
+gerekmektedir. 
+Örnek: "Başvuru tarafımızdan teslim alınmıştır." 
+( 15) Abone tarafından talep edilen taşıma tarihi ve taşıma zamanı NTS zaman planına 
+uyumlu olmalıdır. 
+Sistem Anahtar Performans Göstergeleri ve Sistemin Kesintisiz İşletilmesinde Uyulacak 
+Süreler 
+Madde-14 
+(1) Numara Taşınabilirliği sürecinde aşağıda belirtilen Anahtar Performans Göstergesi 
+(KPI-Key Performance Indicator) kriterleri kullanılacaktır: 
+(A)Taşıma Tarihi ve Zamanı Belirlenmiş Numaraların Taşınabilirlik Başarı Oranı: 
+Taşıma tarihi ve zamanı belirlenmiş olan numaraların numara taşıma işlemleri için 
+belirlenmiş zaman krite;leri dahilinde, alıcı ve verici haberleşme sağlayıcıların aylık 
+%99 oranında başarılı numara taşıma işlemi elde etmesi gerekmektedir. 
+[SAYFA 54]
+5547
+(B) Ancak, haberleşme sağlayıcısının Kuruma sunacağı mücbir sebeplerin Kurum 
+tarafından kabul edilmesi halinde; taşıma tarihi ve zamanı belirlenmiş olan 
+numaraların, numara taşıma işlemleri için alıcı ve verici haberleşme sağlayıcıların 
+belirlenmiş zaman kriterleri dahilinde en az aylık %98.50 (%98.49 ve altındaki 
+değerler kabul edilmeyecektir.) oranında başarılı numara taşıma işlemi elde etmesi 
+gerekmektedir. 
+(2) Sistemin Kesintisiz İşletilmesinde Uyulacak Süreler: 
+(A) Haberleşme sağlayıcılar sistemi kesintisiz olarak 7 (Yedi) gün 24 (Yirmidört) saat 
+ve aylık %97.5 kullanılabilir durumda olacak şekilde çalıştırmakla yükümlüdürler. 
+(B) Sistem güncelleme yapılacağı zaman 3 (Üç) İş Günü öncesinde Kuruma bildirmekle 
+yükümlü olup yapılacak işin ne kadar süreceği ve hangi zaman aralığında 
+yapılacağına ilişkin ve ayrıca Kurum tarafından ek bilgi istenmesi halinde temin 
+etmekle yükümlüdürler. Ancak, sistem güncellemesinden kaynaklı oluşabilecek 
+kesintiler yukarıda belirtilen fıkradaki aylık %97.5 kesintisiz hizmet oranının içinde 
+bulunmalıdır. 
+(C) Haberleşme sağlayıcılar numara taşıma sistemlerinde, sistemin fonksiyonlarını 
+yerine getirememesinden kaynaklı herhangi bir arıza oluşumundan itibaren en fazla 
+3 (Üç) saat içinde Kuruma elektronik posta yolu ve sistem arıza bildirim 
+numaralarına ulaşarak bilgi vermekle yükümlüdürler. Ancak, sistem kesintisi veya 
+sistemin fonksiyonlarının devre dışı kalması yukarıdaki fıkrada belirtilen aylık 
+%97.5 oranındaki kesintisiz hizmet oranının hesaplanmasına dahil edilir. 
+(Ç) Sistem kesintisinin haberleşme sağlayıcı kaynaklı olmaması halinde, yukarıdaki 
+fıkrada belirtilen sistemin aylık %97.5 oranındaki kesintisiz çalışma süresi 
+hesaplanmasına dahil edilmez. 
+[SAYFA 55]
+5548
+Taşıma Başvurularının İptallerinde İzlenecek Süreç Ve Yöntemler 
+Madde-15 
+(]) Genel Kurallar 
+Bu maddede yer alan kurallar bireysel, kurumsal ve şahıs şirketi fark etmeksizin tüm 
+r.ur..ara taşıma sürecindeki numaralara uygulanır. 
+(A) İptal Başvuru Kanalları 
+Bireysel, kurumsal ve şahıs şirketleri, numara taşıma başvuru iptallerini aşağıdaki 
+kanallardan yapabilirler: 
+(a) Alıcı haberleşme sağlayıcının resmi İnternet sitesinde oluşturacağı ve hizmete 
+sunacağı bir arayüz üzerinden, 
+(b) Alıcı haberleşme sağlayıcının çağrı merkezi üzerinden, 
+(c) Alıcı haberleşme sağlayıcının resmi İnternet sitesinde yayımlayacağı bir kısa 
+numaraya gönderilecek SMS üzerinden. 
+(B) Bilgilendirmeler, İptale Yetkili Numaranın Belirlenmesi ve Doğrulama 
+Kodu 
+(a) Numara taşıma iptal başvurusu alıcı haberleşme sağlayıcı tarafından işleme 
+alınarak iptal süreci başlatılır. İptal işleminin başlatılması ile taşınacak numara 
+ile iptale yetkili numaraya SMS (kısa mesaj) ile bilgilendirme mesajı 
+gönderilir. 
+(b) Numara Taşıma Başvuru Formunda iptale yetkili numara kısmın doldurulması 
+zonınludur. Bu alana, taşınacak numaranın kendisi veya abonenin beyan ettiği 
+iptale yetkili bir numara yazılır. 
+( c) Doğıulama kodu {OTP), numara taşmıa başvurusunda "İptale Yetkili Numara" 
+olarak belirtilen numaraya gönderilir. 
+(ç) İletişim numarası, SMS bilgilendirmesi veya OTP mesajlarının gönderilmesi 
+amacıyla kullanılamaz. Bu numara, sadece abonenin numara taşıma sürecinde 
+bir sorun yaşanması ve/veya aboneye ulaşılamaması durumunda irtibat 
+sağlanması amacıyla kullanılır. 
+[SAYFA 56]
+5549
+(2) Bireysel Numara Taşıma İptalleri 
+(A) Taşıma talebinde tek numaranın bulunması: 
+(a) SMS bilgilendirmesi, varsayılan (default) olarak taşınacak numaraya 
+gönderilir. Ancak başvuru formunda iptale yetkili numara olarak taşınacak 
+numaradan farklı bir numara yazılmışsa, bilgilendirme hem taşınacak 
+numaraya hem de yetkili numaraya iletilir. 
+(b) İptal işleminde kullanılan doğrulama kodu (OTP) kısa mesajı, numara taşıma 
+başvurusunda "İptale Yetkili Numara" olarak farklı bir numara girilmesi 
+halinde yetki verilen numaraya; farklı bir numara belirtilmemesi halinde ise 
+sadece taşınacak numaranın kendisine gönderilir. 
+(B) Aynı taşıma başvurusunda birden fazia bireysel numaranın olması: 
+(a) SMS bilgilendirmesi, taşıma iptali yapılacak her bir numaraya ayrı ayrı 
+ve iptale yetkili numara olarak belirtilen numaraya gönderilir. 
+(b) Aynı referans numarasına bağlı birden fazla numara için taşıma talebi 
+yapıldığı bu durumda, iptal işleminde kullanılan doğrulama kodu (OTP) 
+sadece "İptale Yetkili Numara" ya gönderilir. 
+(C)İptal Talebinin Alıcının Resmi İnternet Sitesinden Yapılması: 
+(a) Numara taşıma iptal başvurusunu başlatacak olan abone, alıcı 
+haberleşme sağlayıcının İnternet sitesi üzerinden sadece taşıma 
+başvurusunda bulunduğu mobil numarasını girerek sorgulama yapar. 
+(b) Web ara yüzünde iptal işlemi yapılacak numara(lar) seçilir. 
+(c) Sorgulanan numara, numara taşıma başvurusunun iptal edilebileceği süre 
+içerisinde ise, tekil veya birden fazla taşınacak numaraya bağlı olarak; 
+formda belirtilen iptale yetkili numaraya iptal işlemini başlatmak için 
+OTP üzerinden SMS ile doğrulama kodu gönderilir. 
+(ç) Web arayüzünde kodun girişi beklenir. 
+(d) Kodun doğru girişi ile taşınacak mobil numaranın veya numaraların 
+numara taşıma iptal süreci başlatılmış olur. 
+[SAYFA 57]
+5550
+( e) İptal sürecinin başlatıldığına dair bilgilendirme kısa mesajı, taşıma iptali 
+yapılacak numara(lar) ve iptale yetkili olarak belirtilen numaraya 
+gönderilir. 
+(f) Bu süreçte herhangi bir başvuru dokümanı kullanılmaz. 
+(D) İptal Talebinin Alıcının Çağrı Merkezinden Yapılması: 
+(a) Çağrı merkezine ulaşarak mobil numara taşıma iptal başvurusu yapmak 
+isteyen abone taşıma başvurusunda bulunduğu numarayı çağrı merkezi 
+temsilcisine iletir ve temsilci abone adına sistemden sorgulama yapar. 
+(b) Web ara yüzünde iptal işlemi yapılacak numara(lar) seçilir. 
+(c) Sorgulanan numara, taşıma başvurusunun iptal edilebileceği süre içerisinde 
+ise çağrı merkezi temsilcisi, başvuru formunda iptale yetkili olan numaraya 
+OTP yöntemi ile doğrulama kodunun gönderilmesini sağlar. 
+(ç) Çağrı merkezi temsilcisi doğrulama kodunu aboneden sözlü olarak alır, kodu 
+ekrana girer ve iptal sürecini başlatarak aboneye SMS ile bilgilendirme 
+mesajı gönderilmesini sağlar. 
+(d) İptal sürecinin başlatıldığına dair bilgilendirme kısa mesajı, taşıma iptali 
+yapılacak numara ve iptale yetkili olarak belirtilen numaraya gönderilir. 
+(e) Bu süreçte herhangi bir başvuru dokümanı kullanılmaz. 
+(3) Kurumsal ve Şahıs Şirketlerinin Numara Taşıma İptal İşlemleri Detayı 
+(A) İptal Talebinin Alıcının Resmi İnternet Sitesinden Yapılması: 
+{a) Numara taşıma iptal başvurusunu başlatacak olan abone, alıcı 
+haberleşme sağlayıcının İnternet sitesi üzerinden numara taşıma 
+başvurusunda bulunduğu telefon numarasını ve/veya referans numarasını 
+girerek sorgulama yapar. 
+(b) Web ara yüzünde iptal işlemi yapılacak numara(lar) seçilir. 
+(c) Sorgulanan referans ve/veya telefon numarası, numara taşıma 
+başvurusunun iptal edilebileceği süre içerisinde ise sorgulanan referans 
+[SAYFA 58]
+5551
+numarasına bağlı mobil numaraların iptal işlemini başlatmak için 
+başvuru formunda iptale yetkili numara olarak belirtilen numaraya, OTP 
+yöntemi ile doğrulama kodu gönderilir. 
+(ç) Web ara yüzünde kodun girişi beklenir. 
+(d) Kodun doğru girişi ile numara taşıma iptal süreci başlatılmış olur. 
+(e) İptal sürecinin başlatıldığına dair bilgilendirme kısa mesajı, taşıma iptali 
+yapılacak numara(lar) ve iptale yetkili olarak belirtilen numaraya 
+gönderilir. 
+(f) Bu süreçte herhangi bir başvuru dokümanı kullanılmaz. 
+(B) İptal Talebinin Alıcının Çağrı Merkezinden Yapılması: 
+(a) Çağrı merkezine ulaşarak mobil numara taşıma iptal başvurusu yapmak isteyen 
+abone taşıma başvurusunda bulunduğu numarayı çağrı merkezi temsilcisine 
+iletir ve temsilci abone adına sistemden sorgulama yapar. 
+(b) Web ara yüzünde iptal işlemi yapılacak numara(lar) seçilir 
+(c) Sorgulanan referans ve/veya telefon numarası, taşıma başvurusunun iptal 
+edilebileceği süre içerisinde ise çağrı merkezi temsilcisi, başvuru formunda 
+iptale yetkili olan numaraya OTP yöntemi ile doğrulama kodunun 
+gönderilmesini sağlar. 
+(ç) Çağrı merkezi temsilcisi doğrulama kodunu, aboneden sözlü olarak alır, kodu 
+ekrana girer ve iptal sürecini başlatarak aboneye SMS ile bilgilendirme mesajı 
+gönderilmesini sağlar. 
+(d) İptal sürecinin başlatıldığına dair bilgilendirme kısa mesajı, taşıma iptali 
+yapılacak numara(lar) ve iptale yetkili olarak belirtilen numaraya gönderilir. 
+(e) Bu süreçte herhangi bir başvuru dokümanı kullanılmaz. 
+Kurul Kararları 
+Madde-16 
+Bu Tebliğ'in uygulanmasında gerekli görülmesi halinde Kurul kararı ile düzenleme yapılır. 
+[SAYFA 59]
+5552
+Yürürlükten Kaldırma 
+Madde-17 
+İşbu dokümanın yürürlüğe girdiği tarihten başlayarak, 29.3.2019 tarihli ve 2019 -K/BTHK -
+08.11 sayılı Yönetim Kurulu kararı ile 5.4.2019 tarihli ve 48 sayılı Resmi Gazete'nin EK 
+IIl'ünde yayınlanarak yürürlükte bulunan "Numara Taşınabilirliği Uygulama Usullerine İlişkin 
+Tebliğ" altında yapılan işlemlere halel gelmeksizin "Numara Taşınabilirliği Uygulama 
+Usullerine İlişkin Tebliğ" yürürlükten kalkar. 
+Yürürlüğe Giriş 
+Madde-18 
+İşbu doküman, Resmi Gazete'de yayımlandığı tarihten başlayarak yürürlüğe girer. 
+[SAYFA 60]
+5553
+EK-1 
+l 1111 i i i ı i l 1111 ı ı f ı ı ı l ' 
+. 111i1111 i i I i 1!11111 111 
+___ :Çoklu numara taşıma taleblnde, bir veya birden fazla numaranın herhangi blrL _____ ·ı .. ··--q' __ v••_ .. -·ı:_··· 
+·nedenden dolayı taşınamaması durumunda, ,ı:eriye kalan numaralar taşınsın mı? 
+1 
+1 1 
+1 ' 
+1 i 
+i -...... .. .•... , ••........••..... , ..•... , . -•. ··-~······L-... _, .... ~ .... --... • .. +--·(·-
+Bu formda bellrtllen numaranın/numaraların yukarıda adı ııeçen alıcı haberleıme ni:layıcısına taşınmasına iliıkin blla;Uerin,f-----i--
+-:alıcı haberleşme sağlayıcısı tarafından numara taıama sürecinde gerekli birimlere verilmeslne ve bu ı,ıemin kendi adıma alıcıL__ 
+;haberleşme sallayıcısı tarafından yOri.ltülmeslne ve/veya iJbu formda belirtilen numara/numaraların taşınmasına iliJkln! 
+'.iptalinde tek kullanımlık flfrenln yukarıda yer alan iptale yetkili numaraya iletilmesine oniily veriyon.,m, '· · 
+... ·i--' · -imza::-~·-. : ! ····r ·T·•---·-· ... 
+! .... J .... 1:.~-·~:c···r··-~r_:J~.::.~~:··c:1::.:::ı:: ··-~ . 
+. • ·.· ~·: r~· ~!:::ı: ! TF' -··F··· :, r··: 
+I•---- , .• \ •. ,. ·-·-: ··-· 1-.----! .. '-·--· -·-·----··--J ··-i _· .. ···-·······--·····-: --'·-···•L ... i _,.! .. .l ..... J __ J ..... ' ... ..! ___ ;·-·-, ___ · ___ .· -·-• 
+1 
+••... ! -'···-·:···--i"-·: 
+Bu form ile yapılan numara taşıma talebi, verici haberleşme sağlayıcısı ile olan abonelik sözleşmesini fesih talebl anlamım taşır.f ... ; 
+:Abonenin alıcı haberleşme sağlayıcısı ile olan abonelik sözleşmesi numaranın flllen taşınması ile yürürlüğe girer. Abonenin verici). __ ] 
+·haberleşme sağlayıcısı ile olan abonelik sözleşmesl de aynı tarih itibarı ile fesholunmuş sayılır. Abonenin mevcut haberleşme! 
+sağlayıcısına karşı olan halihazırdaki mail yükümlülükleri numaranın taşınması ile sona ermez. Abone 6/2012 Elektronik Haberleşmel 
+Ya_sa.,s_ı uy~n,nça hak v~_vükqmt,ülQ~lç~.~~1'9:·\• .... ··: .. ····r··_:.LJ ·1·-:ı --.···;-~.:-..ı··-.. :·; :_ .. ı .L .. :.... .. ..... ; .... ;. 
+[SAYFA 61]
+5554
+EK-2 
+Şirket logo~u ··,ı, ı ~ r ... t l R~fe~ns N-o; ..... ~.~ i,·:·· ··········::,o:······;···"" 
+i ' ı L J ,...ı -+-' --.--+--+--+-. --.--i•.....--,·,--,,--, 
+. J. +~~·:JJj_ :·T. !c-a!1ih:j ! ~
+1
+_l_! j / I_ ! 1 _ 1 1 .-ı-• 
+1 BİREYSEL ABONELER İÇİN MOBİL NUMARA TAŞIMA SAHTECİLİK FORMU : 
+· ···-r··-·ı ·; .. ··r ·r-··r ·1 ··1 ··-·1··-·--T--··ı··----r T-.. r···r··•ı-1-·ı·-··-r·T·-·i--·-ı-r· ····1· .. ( · 
+•soyadı 
+, Doğum Tarihi 
+, Önceki Soyadı 
+. ·1 ffetişi;,; N;;;;,;r~~; "i >---+--+--+--+--+--+--r-,__f-1 
+. İletişim Numarası 2 >---+--t--+--+--,__ ....... ,__-.___,,. __ ,~-·······•·--< 
+.-· , r . ' i ı 1 ı ; 
+! i ! ! 
+·:B~şv.~·r;;:~:~~~~/v.~fııF~~··rJ. t • t-)-t(.-(j ~!-. 
+;KimlikT_ür~ .. -. □~ı<rc:_ ~□I{.·_q~al~E01--□~o:'~:-P~~:~;r,·:.ql)j~~_r_·' 
+.. _ _ .. ,! ... ____ J __ : ! [ l i : ! i j j ) ! i : 
+• Kimlik[ Pa~!lport ~ı:ı >---ı--ı--ı--ı--ı--ı--ı----,1---,1---,---<---<----4----4-+-+-+--+--+--+--+--+__.___.___.___._-ı 
+... · ... ,Adı ··········-. ····--· --·. ·f-f-f-f-f-f-f-1-,ı-,ı-,--ı--ı--ı--ı--ı--ı-+-+-+-+-+-+-+-+-+-+--+ 
+'Soyadı 
+1 Doğum Tarihi · 
+: İrtibat Telefo~u 
+···-•·~· 
+' . ! ; i i 
+; 
+-ı 
+1 
+Bu Formda belirtilen numaranın/numaraların ilgili haberleşme sağlayıcısına taşınma süreci bilgim: 
+··[ve iznim olmadan başlatılmıştır. Bu işlem ile ilgili gerekli yasal işlemlerin yapılmasını talep[ ··
+1 
+7 ediyorum. i ,-· 
+··\ 
+[SAYFA 62]
+5555
+EK-3 
+Şirketloaosu ; Referans No~· -------
+i 1 . : • . • İ . İ İ İ 
+i KURu'ıııisAL ABON,ELER ıciiıı MOBİL NUMARA, TASIMA TALEP FORMU 
+i : 1 · 1 . i , : l ! ! ! : l : : 
+1 
+: 1 ! i i l ; l 
+Başvuruda Bulunan KIJİ 
+! j . . 1 • 
+i i 
+jKimli~Türü 
+! j .. 
+1 i 1 
+i i i 
+. i : : 
+pAske~ 
+1 ' ! 
+'.Klmllk/PasaportNoH-+-++-+-H-+-++-+-H-+-++-+-H-+-++--t-t---cH--1 
+'Adı 
+:soyadı 
+i i 
+iTicaret Sldl No 
+T~şınacak Numara Bilgileri 
+:~~~.'~~:~~;!:~:;~~7~
+0 
+. 1 1 1 i 1 1 1 1 1 1 11 11 l ı ı l ı 1 1 1 1 
+--
+[Numara(lar) 
+iNu~rabloğu' 1 i 1 1 j 1 1 1 1 i I j j 1 / 1 1 1 1 j 1 1 
+' .... .L.! ........ ; ... ! ; 
+:~klu numara taJım:ı talebinde, bir Vl!ya birden fazla numaranın herhanıl blrf .. 
+:nedenden dolayı tııınamamuı durumunda, ıerlye kalan numaralar taıınsın mı7 ! 
+········ -ı·· 
+........... ,_ ............ -·---. . ············--· •·••···l-' ..... --··-··--•···· ..... . 
+jBtı Formda b•lirtl1ın numaranın/num.ıralann yultanda adı ıı:eçen alıcı haberleşrM satıa.,.ıosına taşın~m,.ı lllıkln bilıllıırin,' 
+!alıcı haberleıme sal:tayıcuı tuafından numara taşıma sOreclnde ıerekll blrfmlere verllm!!slne .,,. bı.ı IJ!emln kendi ;ıdıma aha, 
+ih.ıberieıme s.ı.11.ryıası tamındaıı yı:irütülmıuine ve/veya i~bu formda helirtilıın numıır-.ı/numnr-.ılıınn tııt•nmıısına ililkin: 
+.· .. ·.Flf ]}''?l'ff Pf~~ı~J{;:';_ 
+····r-·;-·--·; ·-·:•·· .:,-•-;---:-•-:---· ;---·-·+ ..... '·-,···. ·-r··---··· ı'' . . . '-·-···--
+... ~ .... _... i.. -= ... -· .... !,-.: L .. _ L_~, ···-··: __ _..,_,_.,l., .i .. _: .. J-.,--·-··-' .i. i .. -..... ··-····· 
+Bu form ile yapıl.>n numara taşıma t.ılebi, verici haberleşme sallayıcısı ile olan aboneflk sazıe1meslnl fesih t.ılebl anlamını btır.i 
+Abonenin alıcı habeıie;me saAlayıcısı ile olan abonelik sözle$mesi numaranın fillen ta$ınması ile yürüıiüie girer. Abonenin verici 
+haberle~me sağlayıcısı ile olan abonelik sözleşmesi de aynı tarih ltlban ile fesholunmu~ sayılır. Abonenin mevcut haberle;me· 
+saAlayırnma ka!lt olan halihazırdaki mall yük□mlülükleri numaranın la~ınması ile sona ermez. Abone 6/2012 Elektronik Habeı1e$me 
+Yasası uyannca h_ak ve yükün:'!.il!~~-1~-~ tal?i_dlr. 
+[SAYFA 63]
+5556
+EK-4 
+! i ! 1 
+.i. LJ ' i 1 ' ı r 
+r ' + T r-( ·AsoNE-iıli:i.ii.iıiı' ) , 
+TicaretsicilNo i \ :-rrrr' . i j I r ! j 
+~\fü§~;: 11 i 11 ı ı 1 1 1 1 
+1 
+· 1 ! i ' 1 
+'-t--[-·j-
+1 i 1 . 
+l ı 
+1 1 
+1 ı-
+i ··: .j 
+--1----:----:---ı 
+.. ·--r·--,· 
+t· i : . . 
+1 
+----~ 
+.. : N u111~ra!la.~). 
+; 
+t---ir-t--+-t--+--+--+--+--+-1--· : ...... t---1--+-t--+--+--+--+--+--+--1· 
+1 i 1 1 
+1 1 : 
+.. ) ..... ~ ·--t-
+[SAYFA 64]
+5557
+EK-5 
+...... ı .. :._ .. ,ı.: j i I i 
+ı ..... ! i ı ... , .. : .. 1:·· T ,-i -+-+T_····~· !-~-r--+---r---;--;---, 
+i :-----ı j i---:-----h -----!<!~i~=I I ı j I ı 1 
+l. .... L .... ..i ____ [ _____ ; __ .... L ..... .l .... -J. ____ , _____ : _____ ! ----~---··, ___ L __ i -_ ı ___ ; ... l... .... ~--··--.,--··J ..... ! . .J ... __ : ______ ! _______ ! ... _L 
+Bu Formda belirtilen numaraların tahsisli olduğu haberleşme sağlayıcıya iade edilmesi, ilgili diğer 
+haberleşme sağlayıcılarına yapılan bu iade işleminin duyurulması
