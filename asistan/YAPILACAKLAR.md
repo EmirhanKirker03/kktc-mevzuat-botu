@@ -159,6 +159,12 @@ yeniden yazar; commit'ten önce `git checkout asistan/test/*.docx`.)
 - YGK: 17.11.2026 Bilançolar YGK değişikliği eklendi; 126, 127/2026 Meclis Word'üyle değiştirildi (124/2026 hâlâ Gazete kopyası).
 - Derleme 7.698; tüm testler geçti.
 
+## 30 Kasım 2026 haftalık görev
+- Gazete 227–229; 5 yeni metin (1137, 1143, 1149, 1150, 1151/2026); YGK 24.11.2026 (Meclis PDF). Derleme 7.704, sayfa sürüm 69.
+- pdf okuyucu betiği tarayıcıya raw.githubusercontent.com'dan fetch + eval ile yüklenebildi (yapıştırmaya gerek yok).
+- Sunucu testlerinden önce `cd uygulama && npm install` gerekebilir (yeni oturumda node_modules yok).
+- rg_bol bilinen zayıflıklar: aynı sayfada art arda "Sayı : N" satırları (1148/1149) ve "Bakan ... saptar" girişli emirnamelerde giriş satırları önceki metne kalıyor.
+
 ## Haftalık güncelleme (zamanlanmış görev bunu uygular)
 Kullanıcının bilgisayarındaki tarayıcı gerekir (devlet siteleri bulut ortamını engelliyor). Adımlar:
 1. `bash asistan/kurulum.sh`. Son haftalık raporu oku: `sonuc/haftalik.md` (varsa).

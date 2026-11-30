@@ -1,5 +1,16 @@
 # Haftalık veri güncellemesi
 
+## 30 Kasım 2026
+- Resmî Gazete: 3 yeni sayı (227–229, 23–27 Kasım). 5 yeni metin alındı: Numara Taşınabilirliği Uygulama Usullerine İlişkin Tebliğ (A.E. 1137, sayı 227), İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü (A.E. 1143), Açık Alanda Kullanılan Teçhizatın Gürültü Emisyonu (Değişiklik) Tüzüğü (A.E. 1149), Fiyat İstikrar Fonu (Değişiklik) Emirnamesi (A.E. 1150), akaryakıt azami satış fiyatları emirnamesi (A.E. 1151) (dördü sayı 228). 229 yalnızca Ek IV (alınmaz). Kaybolan/değişen eşleşme 0.
+- Metin dosyalarına yalnızca Ek III'ün ilgili sayfaları alındı; kamulaştırma, Merkez Bankası vaziyeti ve Ek IV sayfaları alınmadı. 227'deki tebliğ Gazete'de iki kez basılmış; temiz metin katmanlı ikinci kopya (s. 39–64) alındı.
+- Kusurlar: 1149'un başında aynı sayfadaki 1148 şirket tasfiye duyurusu var; 1151'in giriş satırları ("Bakan ... saptar", 8 satır) bölme kuralı nedeniyle 1150'nin sonunda kaldı; 1137 başında karar sayfasından birkaç satır var. Metinlere dokunulmadı.
+- Yasa Gücünde Kararnameler: 1 yeni (24.11.2026, Bilançoların Güncellenmesine İlişkin Mali Düzenleme ile Alakalı YGK, Gazete'de 129/2026). Meclis'te PDF (metin katmanlı); sayfa işaretleri dışında birebir alındı.
+- Yasalar: Meclis listesinde en üstte hâlâ 74/2026; yeni yasa yok.
+- Yüksek Mahkeme listesi (30 Kasım): yeni yasa 0, yeni karar 2 (5.563 → 5.565), yeni tüzük 4 (1134, 1135, 1143, 1149/2026; dördünün de Gazete kopyası var).
+- Hâlâ eksik: 220 (A.E. 1094, 1095) ve 224 (A.E. 1131, 1132) taranmış resim, yazı tanıma bu oturumda da yapılamadı. A.E. 1115–1130 ana sayfa dizininde hâlâ yok.
+- Derleme 7.698 → 7.704 kayıt (+6), kararlar 5.514 → 5.516; eski metinlerde değişiklik 0. Kalite 11/11; arama 25/25, 10/10, 10/10, 42/42, 12/12; mevzuat listesi 13/13; e2e 24; güvenlik 30/30; tanıtım 20/20; satış 55/55.
+- Yayın: main ve yayin dalları güncellendi; sayfa güncellendi (48 dosya, sürüm 69). "Güncel" tarihi: 27 Kasım 2026.
+
 ## 23 Kasım 2026
 - Resmî Gazete: 7 yeni sayı (220–226, 11–20 Kasım). 4 yeni metin alındı: Mahkeme Kayıt Kalemleri (Değişiklik No:3) Tüzüğü (A.E. 1114, sayı 222), Fiyat İstikrar Fonu (Değişiklik) Emirnamesi (A.E. 1133), Cezaevi (Değişiklik) Tüzüğü (A.E. 1134), Kooperatif Tasarruf Mevduatı Sigorta Fonu Ödeme (Değişiklik) Tüzüğü (A.E. 1135) (üçü sayı 225). Kaybolan eşleşme/metin 0.
 - Alınamayan 4 metin: sayı 220 (A.E. 1094, 1095) ve 224 (A.E. 1131, 1132) akaryakıt/fiyat emirnameleri yalnızca taranmış resim; yazı tanıma bu oturumda yapılamadı (dış kütüphane yüklenemedi). Hedef listesine eklenmedi; sonraki bilgisayar oturumunda yazı tanımayla alınmalı.
