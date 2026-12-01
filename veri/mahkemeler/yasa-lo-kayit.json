@@ -6979,8 +6979,9 @@
   "url": "https://mevzuat.mahkemeler.net/Yasalar/5-2017.doc",
   "sha256": "5d5e8848e77f6a0a6911b39c0b3a27cf034fae2b5830e966d86cf4d245f1f73a",
   "ayni_dosya": true,
-  "durum": "sorun",
-  "hata": "spawnSync soffice ETIMEDOUT"
+  "karakter": 7351,
+  "metin_dosyasi": "veri/mahkemeler/yasalar-lo/908_5-2017.doc.txt",
+  "durum": "tamam"
  },
  "909": {
   "pkey": 909,

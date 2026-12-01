@@ -1,8 +1,8 @@
 {
  "tur": "yasa",
- "basladi": "2026-11-01T09:20:49.044Z",
- "denetlenen": 1233,
- "ayni": 1233,
+ "basladi": "2026-12-01T19:43:07.737Z",
+ "denetlenen": 1232,
+ "ayni": 1232,
  "degisen": [],
  "yeni": [],
  "hata": [
@@ -213,6 +213,10 @@
   {
    "pkey": 474,
    "hata": "HTTP 404"
+  },
+  {
+   "pkey": 479,
+   "hata": "terminated"
   },
   {
    "pkey": 493,
@@ -431,5 +435,5 @@
    "hata": "HTTP 404"
   }
  ],
- "bitti": "2026-11-01T10:37:30.370Z"
+ "bitti": "2026-12-01T21:14:37.665Z"
 }
