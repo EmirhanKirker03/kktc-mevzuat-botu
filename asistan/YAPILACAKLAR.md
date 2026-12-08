@@ -165,6 +165,13 @@ yeniden yazar; commit'ten önce `git checkout asistan/test/*.docx`.)
 - Sunucu testlerinden önce `cd uygulama && npm install` gerekebilir (yeni oturumda node_modules yok).
 - rg_bol bilinen zayıflıklar: aynı sayfada art arda "Sayı : N" satırları (1148/1149) ve "Bakan ... saptar" girişli emirnamelerde giriş satırları önceki metne kalıyor.
 
+## 7 Aralık 2026 haftalık görev
+- Gazete 230–236; 2 yeni metin (1204, 1205/2026, sayı 232). Derleme 7.706, kararlar 5.520.
+- Bulut ortamında tesseract (tur) VAR: taranmış sayfa resimleri buluta taşınabilirse yazı tanıma burada yapılabilir. Ancak resimler
+  sayfa başına 300–570 KB; javascript çıktısı üzerinden aktarmak pratik değil. 220/224'ün 4 emirnamesi (A.E. 1094, 1095, 1131, 1132)
+  hâlâ eksik. Yol: kullanıcı bir klasör bağlarsa (ör. İndirilenler) PDF oraya indirilip device_stage_files ile buluta alınabilir.
+- A.E. 1191–1203 numaraları da ana sayfa dizininde görünmüyor (1115–1130 gibi).
+
 ## Haftalık güncelleme (zamanlanmış görev bunu uygular)
 Kullanıcının bilgisayarındaki tarayıcı gerekir (devlet siteleri bulut ortamını engelliyor). Adımlar:
 1. `bash asistan/kurulum.sh`. Son haftalık raporu oku: `sonuc/haftalik.md` (varsa).
