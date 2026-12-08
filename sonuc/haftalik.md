@@ -1,5 +1,15 @@
 # Haftalık veri güncellemesi
 
+## 7 Aralık 2026
+- Resmî Gazete: 7 yeni sayı (230–236, 30 Kasım–7 Aralık). 2 yeni metin alındı (ikisi de sayı 232): Fiyat İstikrar Fonu (Değişiklik) Emirnamesi (A.E. 1204) ve akaryakıt azami satış fiyatları emirnamesi (A.E. 1205). Diğer sayılarda yalnızca Yüksek Seçim Kurulu kararları, eski eser kurulu kararları, Merkez Bankası duyurusu, Cumhurbaşkanı vekilliği ve Ek IV vardı (alınmaz). Kaybolan/değişen eşleşme 0.
+- Kusur: 1205'in giriş satırları ("Ekonomi ve Enerji Bakanı ... saptar") bilinen bölme zayıflığı nedeniyle metne girmedi; metin "1. Bu Emirname..." maddesinden başlıyor. Metne dokunulmadı.
+- Yasa Gücünde Kararnameler: yeni yok (en üstte hâlâ 24.11.2026). 124/2026 Meclis'te hâlâ yalnızca taranmış PDF.
+- Yasalar: Meclis listesinde en üstte hâlâ 74/2026; yeni yasa yok. Aylık değişim denetimi (1 Aralık): 1.232 yasa aynı, değişen 0, yeni 0 (1 kayıtta bağlantı koptu: pkey 479).
+- Yüksek Mahkeme listesi (8 Aralık): yeni yasa 0, yeni tüzük 0, yeni karar 4 (5.565 → 5.569).
+- Hâlâ eksik: 220 (A.E. 1094, 1095) ve 224 (A.E. 1131, 1132) taranmış resim. Bulutta Türkçe yazı tanıma var, ama sayfa resimleri (300–570 KB) tarayıcıdan buluta taşınamadı. A.E. 1115–1130 ve 1191–1203 ana sayfa dizininde yok.
+- Derleme 7.704 → 7.706 kayıt (+2), kararlar 5.516 → 5.520; eski metinlerde değişiklik 0. Kalite 11/11; arama 25/25, 10/10, 10/10, 42/42, 12/12; mevzuat listesi 13/13; e2e 24; güvenlik 30/30; tanıtım 20/20; satış 55/55.
+- Yayın: main ve yayin dalları güncellendi; sayfa güncellendi (33 dosya, iki parçada, sürüm 71). "Güncel" tarihi: 7 Aralık 2026.
+
 ## 30 Kasım 2026
 - Resmî Gazete: 3 yeni sayı (227–229, 23–27 Kasım). 5 yeni metin alındı: Numara Taşınabilirliği Uygulama Usullerine İlişkin Tebliğ (A.E. 1137, sayı 227), İthalatı ve İhracatı (Düzenleme ve Denetim) (Değişiklik) Tüzüğü (A.E. 1143), Açık Alanda Kullanılan Teçhizatın Gürültü Emisyonu (Değişiklik) Tüzüğü (A.E. 1149), Fiyat İstikrar Fonu (Değişiklik) Emirnamesi (A.E. 1150), akaryakıt azami satış fiyatları emirnamesi (A.E. 1151) (dördü sayı 228). 229 yalnızca Ek IV (alınmaz). Kaybolan/değişen eşleşme 0.
 - Metin dosyalarına yalnızca Ek III'ün ilgili sayfaları alındı; kamulaştırma, Merkez Bankası vaziyeti ve Ek IV sayfaları alınmadı. 227'deki tebliğ Gazete'de iki kez basılmış; temiz metin katmanlı ikinci kopya (s. 39–64) alındı.
