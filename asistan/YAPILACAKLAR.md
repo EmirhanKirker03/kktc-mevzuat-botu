@@ -172,6 +172,10 @@ yeniden yazar; commit'ten önce `git checkout asistan/test/*.docx`.)
   hâlâ eksik. Yol: kullanıcı bir klasör bağlarsa (ör. İndirilenler) PDF oraya indirilip device_stage_files ile buluta alınabilir.
 - A.E. 1191–1203 numaraları da ana sayfa dizininde görünmüyor (1115–1130 gibi).
 
+## 14 Aralık 2026 haftalık görev
+- Gazete 237–241; 1 yeni metin (1228/2026, sayı 239, metin katmanı temiz). Derleme 7.707, kararlar 5.521. Kaybolan/değişen eşleşme 0.
+- Basımevi tablosunda tarih bazen tek haneli günle yazılıyor ("9.12.2026"); listeye 09.12.2026 olarak yazıldı.
+
 ## Haftalık güncelleme (zamanlanmış görev bunu uygular)
 Kullanıcının bilgisayarındaki tarayıcı gerekir (devlet siteleri bulut ortamını engelliyor). Adımlar:
 1. `bash asistan/kurulum.sh`. Son haftalık raporu oku: `sonuc/haftalik.md` (varsa).
