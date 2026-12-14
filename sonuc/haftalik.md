@@ -1,5 +1,14 @@
 # Haftalık veri güncellemesi
 
+## 14 Aralık 2026
+- Resmî Gazete: 5 yeni sayı (237–241, 8–12 Aralık). 1 yeni metin alındı: 2026 Fiyat İstikrar Fonu (Akaryakıt, Tarımsal Ürün ve Tüketim Maddeleri) (Fona Yatırılacak Miktarlar) (Değişiklik) Emirnamesi (A.E. 1228, sayı 239; metin katmanı temiz, yazı tanıma gerekmedi). Diğer sayılarda Yüksek Seçim Kurulu ilanları (erken seçim ve BMÜ/İHÜ sonuçları), Rekabet Kurulu kararları, şirket duyuruları, Merkez Bankası vaziyeti, Cumhurbaşkanı vekilliği ve Ek IV vardı (alınmaz). Kaybolan/değişen eşleşme 0.
+- Yasa Gücünde Kararnameler: yeni yok (en üstte hâlâ 24.11.2026).
+- Yasalar: Meclis listesinde en üstte hâlâ 74/2026; yeni yasa yok.
+- Yüksek Mahkeme listesi (14 Aralık): yeni yasa 0, yeni tüzük 0, yeni karar 1 (5.569 → 5.570; 17.11.2026 tarihli şirket hisse tahsisi kararı).
+- Hâlâ eksik: 220 (A.E. 1094, 1095) ve 224 (A.E. 1131, 1132) taranmış resim.
+- Derleme 7.706 → 7.707 kayıt (+1), kararlar 5.520 → 5.521; eski metinlerde değişiklik 0. Kalite 11/11; arama 25/25, 10/10, 10/10, 42/42, 12/12; mevzuat listesi 13/13; e2e 24; güvenlik 30/30; tanıtım 20/20; satış 55/55.
+- Yayın: main ve yayin dalları güncellendi; sayfa güncellendi (49 dosya, iki parçada, sürüm 73). "Güncel" tarihi: 12 Aralık 2026.
+
 ## 7 Aralık 2026
 - Resmî Gazete: 7 yeni sayı (230–236, 30 Kasım–7 Aralık). 2 yeni metin alındı (ikisi de sayı 232): Fiyat İstikrar Fonu (Değişiklik) Emirnamesi (A.E. 1204) ve akaryakıt azami satış fiyatları emirnamesi (A.E. 1205). Diğer sayılarda yalnızca Yüksek Seçim Kurulu kararları, eski eser kurulu kararları, Merkez Bankası duyurusu, Cumhurbaşkanı vekilliği ve Ek IV vardı (alınmaz). Kaybolan/değişen eşleşme 0.
 - Kusur: 1205'in giriş satırları ("Ekonomi ve Enerji Bakanı ... saptar") bilinen bölme zayıflığı nedeniyle metne girmedi; metin "1. Bu Emirname..." maddesinden başlıyor. Metne dokunulmadı.
